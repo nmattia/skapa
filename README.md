@@ -14,7 +14,7 @@
 [SKÅPA](https://skapa.build) (or simply, `skapa`) is a tool that generates 3d models compatible with IKEA's [SKÅDIS](https://www.ikea.com/ch/en/cat/skadis-series-37813/) pegboards.
 
 
-The models can be customized and downloaded, and are meant to be then sliced and 3D printed (see [Printables App page]([https://www.printables.com/model/1133217-skapa-parametric-app-for-ikea-skadis-pegboard](https://www.printables.com/app/xRvk3ZW-skapa-skapa-skadis-generator))).
+The models can be customized and downloaded, and are meant to be then sliced and 3D printed (see [Printables App page](https://www.printables.com/app/xRvk3ZW-skapa-skapa-skadis-generator)).
 
 SKÅPA is a **passion project**, not a commercial product of any kind! To learn about how it works and how it was built, read [this](https://nmattia.com/posts/2025-03-24-skapa-intro/).
 
